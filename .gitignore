@@ -1,0 +1,10 @@
+```gitignore
+__pycache__/
+.ipynb_checkpoints/
+*.xlsx
+*.xls
+*.csv
+.DS_Store
+Thumbs.db
+data/
+output/
