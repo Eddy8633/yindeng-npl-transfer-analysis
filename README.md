@@ -110,9 +110,3 @@ Extraction rules may need adjustment
 Manual validation is recommended
 
 ---
-
-## 📄 License
-
-This project is intended for research and educational purposes only.
-
----
