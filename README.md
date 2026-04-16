@@ -40,7 +40,8 @@ Notes:
 
 ```text
 project/
-├─ Yindeng_Transfer_Announcement_Analysis.ipynb
+├─ notebook_en.ipynb
+├─ notebook_ch.ipynb
 ├─ README.md
 ├─ requirements.txt
 ├─ .gitignore
